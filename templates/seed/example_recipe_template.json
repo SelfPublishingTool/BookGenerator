@@ -1,0 +1,16 @@
+{
+  "id": "cookbook.recipe.default",
+  "name": "Recipe Page - Two Column",
+  "description": "Default recipe page with header image, metadata row, ingredients & directions two-column layout, and nutrition footer.",
+  "trimSize": "6x9",
+  "margins": { "top": 72, "bottom": 72, "left": 72, "right": 72, "bleed": 0 },
+  "fonts": { "heading": "Merriweather", "body": "Inter" },
+  "colors": { "primary": "#1f2937", "accent": "#f97316" },
+  "sections": [
+    { "id": "headerImage", "type": "image", "bounds": { "x": 72, "y": 72, "width": 396, "height": 180 } },
+    { "id": "metaRow", "type": "metadata", "bounds": { "x": 72, "y": 260, "width": 396, "height": 40 } },
+    { "id": "ingredients", "type": "ingredients", "bounds": { "x": 72, "y": 310, "width": 180, "height": 360 } },
+    { "id": "directions", "type": "directions", "bounds": { "x": 264, "y": 310, "width": 204, "height": 360 } },
+    { "id": "nutrition", "type": "nutrition", "bounds": { "x": 72, "y": 680, "width": 396, "height": 80 } }
+  ]
+}

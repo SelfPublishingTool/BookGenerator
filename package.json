@@ -1,0 +1,25 @@
+{
+  "name": "tool-creazione-libri",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "editor",
+    "export",
+    "ai"
+  ],
+  "scripts": {
+    "install:all": "pnpm install --filter ./...",
+    "build": "pnpm -w -s -r build",
+    "dev": "concurrently \"pnpm --filter frontend dev\" \"pnpm --filter backend dev\"",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0",
+    "pnpm": "^8.0.0"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.3.3"
+  }
+}

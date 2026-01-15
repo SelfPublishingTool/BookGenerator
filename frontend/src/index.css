@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimal base styles (migrated from styles.css) */
+html, body, #root { height: 100%; }
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+
+/* Legacy UI styles merged from ui.css (kept as utility fallbacks) */
+.ui-btn { @apply inline-flex items-center justify-center rounded-md px-3 py-1.5 border border-gray-200 bg-white text-gray-900 cursor-pointer; }
+.ui-btn--primary { @apply bg-blue-600 text-white border-blue-600; }
+.ui-btn--danger { @apply bg-red-500 text-white border-red-500; }
+.ui-btn--ghost { @apply bg-transparent; }
+.ui-btn--sm { @apply px-2 py-1 text-sm; }
+.ui-btn--md { @apply px-3 py-1.5 text-sm; }
+.ui-btn--lg { @apply px-4 py-2 text-base; }
+
+.ui-dropdown { @apply relative inline-block; }
+.ui-dropdown__menu { @apply absolute left-0 mt-2 bg-white border border-gray-200 shadow-lg z-50 min-w-[160px]; }
+.ui-dropdown__item { @apply px-3 py-2 cursor-pointer; }
+.ui-dropdown__item:hover { @apply bg-gray-100; }
+
+/* App shell */
+.app-shell { display: grid; grid-template-columns: 240px 1fr 360px; grid-template-rows: 56px 1fr; height: 100vh; }
+.app-header { grid-column: 1 / -1; display: flex; align-items: center; padding: 8px 16px; border-bottom: 1px solid #eee; background: #fff; }
+.app-left { border-right: 1px solid #eee; padding: 8px; overflow: auto; background: #fafafa; }
+.app-center { padding: 12px; overflow: auto; background: #fff; }
+.app-right { border-left: 1px solid #eee; padding: 12px; overflow: auto; background: #fafafa; }
+
+.pages-list { @apply flex flex-col gap-2; }
+.page-item { @apply bg-white border border-gray-200 p-2 rounded-md cursor-pointer; }
+.page-item--active { border-color: #2563eb; box-shadow: 0 2px 8px rgba(37,99,235,0.08); }
