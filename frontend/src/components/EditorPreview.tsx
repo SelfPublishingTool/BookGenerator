@@ -3,7 +3,6 @@ import { renderSvg } from 'editor';
 import useDrag from '../hooks/useDrag';
 import ResizeHandles from './ResizeHandles';
 import { useEditorState } from '../state/EditorState';
-import useExport from '../hooks/useExport';
 import { Button } from '../ui';
 
 export const EditorPreview: React.FC = () => {
@@ -231,7 +230,7 @@ export const EditorPreview: React.FC = () => {
     return () => window.removeEventListener('keydown', onKey);
   }, [selectedElementId, commandManager, page]);
 
-  const downloadPdf = useExport();
+  
 
   return (
     <div>
